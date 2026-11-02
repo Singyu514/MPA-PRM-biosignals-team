@@ -1,0 +1,7 @@
+{
+  "confidence_threshold": 0.6,
+  "fs": 40.0,
+  "cv_mean_net_benefit": 0.04923765961501811,
+  "cv_std_net_benefit": 0.04088318635259114,
+  "baseline_net_benefit": -1.130813953488372
+}
